@@ -11,7 +11,7 @@
 
 - Dissolve with emissive edge - https://www.youtube.com/watch?v=w-qef3-pTBY&t=37s 
 - Outline shader - https://www.youtube.com/watch?v=deUc7FnGvQo&t=10s 
-
+- https://forums.unrealengine.com/t/remove-blendable-using-blueprint/362668
 # Step by step plan 
 
 - Follow each tutorial and implement the shaders 
