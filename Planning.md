@@ -38,6 +38,6 @@
 - Finding FAB assets was really hard as well, had quite a lot of issues with most not working so kept to a low poly stylised asset pack, working with an artist here would have been beneficial 
 - Creating the shaders I found quite easy and really enjoyed, I liked following the tutorial and expanding on it to make it my own i.e using rainbow noise matieral instead of a generic noise to create a more interesting dissolve effect 
 - Working under such a tight deadline really made me feel the pressure and I have realised that I need to practice more with this as it did impact the quality of my work as I was quite consumed by the time hvaing it put stress on me to complete it immediately 
-- Even though there was a time restraint I was able to manage breaks well and complete the tasks required, I was also able to take in what I was doing and learn along the way 
+- Even though there was a time restraint I was able to  complete the tasks required, I was also able to take in what I was doing and learn along the way 
 - This task has also made me reflect on my confidence wihtin this area as a whole, I chose this task originally because I enjoyed working with particle systems but having now been able to explore shaders I have realised I have more confidence within working with materials and creating my own and less within particle systems as I seemed to have struggled more with this, this time around 
 - I also really enjoyed exploring DMI more and creating blueprints which worked alongside the shaders I created 
